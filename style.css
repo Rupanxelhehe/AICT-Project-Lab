@@ -1,0 +1,358 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+    overflow-x:hidden;
+    background:#262525;
+    color:white;
+}
+
+/* ========================= */
+/* NAVIGATION BAR */
+/* ========================= */
+.navlist{
+    display:flex;
+    gap:3rem;
+    width:100%;
+    height:80px;
+    justify-content:center;
+    align-items:center;
+    position:fixed;
+    top:0;
+    left:0;
+    z-index:1000;
+    background:rgba(0,0,0,0.4);
+    backdrop-filter:blur(8px);
+}
+
+.navlist li{
+    list-style:none;
+}
+
+.navlist li a{
+    text-decoration:none;
+    text-transform:uppercase;
+    color:white;
+    font-size:1rem;
+    transition:0.3s;
+}
+
+.navlist li a:hover{
+    color:#3877ff;
+}
+
+/* ACTIVE LINK */
+.navlist a.active{
+    color:#3877ff;
+    font-weight:bold;
+    border-bottom:2px solid #3877ff;
+}
+
+/* ========================= */
+/* HOME PAGE LAYOUT */
+/* ========================= */
+.container{
+    min-height:100vh;
+    width:100%;
+    display:flex;
+}
+
+.left-container,
+.right-container{
+    height:100vh;
+    display:flex;
+    align-items:center;
+}
+
+.left-container{
+    width:70%;
+    padding-left:5rem;
+}
+
+.right-container{
+    width:30%;
+    background:linear-gradient(#262525,#3877ff);
+}
+
+.content h1{
+    color:#3877ff;
+    font-size:3rem;
+}
+
+.content h2{
+    margin-bottom:15px;
+}
+
+.content p{
+    line-height:1.6;
+    max-width:600px;
+}
+
+/* BUTTONS */
+.btn button{ 
+        margin: 1rem;
+         border: .1rem solid #3877ff;
+          font-size: 1.1rem; 
+          padding: .8rem 1.5rem; 
+          border-radius: .5rem;
+          
+         }
+         
+        .btn :nth-child(1){
+             background-color: transparent; 
+             color: white;  
+            }
+         .btn :nth-child(2){
+             background-color:transparent; 
+         }
+
+         .contact-btn{
+             
+              text-decoration: none; 
+              
+            }
+.design .circle{
+                aspect-ratio: 1;
+                position: absolute;
+                border-radius: 50%;
+                top: 50%;
+                left: 70%;
+                transform: translate(-50%,-50%);
+            }
+            .circle:nth-child(1){
+                background:linear-gradient(90deg,#262525 50%,#262525 50%);
+                background-color: rgb(179, 18, 18);
+                width: 20rem;
+
+            }
+            .circle:nth-child(2){
+                background-color: rgb(255, 254, 254);
+                width: 17rem;
+                background-image: url(image.png);
+                background-size: 100%;
+                background-repeat: no-repeat;
+                box-shadow: 0 0 1rem #102a80,
+                inset 0 0  1rem#102a80;
+            }
+       
+
+
+/* ========================= */
+/* DESIGN CIRCLES */
+
+
+/* ========================= */
+/* COMMON PAGE SECTION */
+/* ========================= */
+.page-section{
+    min-height:100vh;
+    padding:120px 20px 50px;
+    text-align:center;
+}
+
+.page-section h1{
+    color:#3877ff;
+    font-size:3rem;
+    margin-bottom:30px;
+}
+
+/* ========================= */
+/* ABOUT PAGE */
+/* ========================= */
+.about-section{
+    padding:120px 20px;
+    text-align:center;
+}
+
+.about-card{
+    width:60%;
+    margin:auto;
+    padding:30px;
+    border-left:6px solid #3877ff;
+    background:rgba(255,255,255,0.05);
+    border-radius:12px;
+}
+
+.about-img{
+    width:180px;
+    height:185px;
+    border-radius:50%;
+    border:5px solid #3877ff;
+    margin-bottom:15px;
+}
+
+/* ========================= */
+/* EDUCATION */
+/* ========================= */
+.edu-section{
+    min-height:100vh;
+    background:#262525;
+    padding:120px 20px 60px;
+    text-align:center;
+    color:white;
+}
+
+.edu-section h1{
+    font-size:3rem;
+    color:#3877ff;
+    margin-bottom:40px;
+}
+
+.edu-card{
+    width:60%;
+    margin:20px auto;
+    padding:20px;
+    border-left:6px solid #3877ff;
+    background:rgba(255,255,255,0.05);
+    border-radius:12px;
+}
+
+/* ========================= */
+/* PROJECTS */
+/* ========================= */
+.card{
+    width:70%;
+    margin:20px auto;
+    padding:20px;
+    border:2px solid #3877ff;
+    border-radius:12px;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+    box-shadow:0 0 15px #3877ff;
+}
+
+.card img{
+    width:30%;
+    border-radius:10px;
+    margin-bottom:10px;
+}
+
+/* ========================= */
+/* SKILLS */
+/* ========================= */
+.skill-box{
+    display:inline-block;
+    margin:10px;
+    padding:12px 25px;
+    border:2px solid #3877ff;
+    border-radius:10px;
+    transition:0.3s;
+}
+
+.skill-box:hover{
+    background:#3877ff;
+}
+
+/* ========================= */
+/* CONTACT FORM */
+/* ========================= */
+.contact-form{
+    width:50%;
+    margin:auto;
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.contact-form input,
+.contact-form textarea{
+    padding:12px;
+    border:none;
+    border-radius:8px;
+}
+
+.contact-form button{
+    padding:12px;
+    background:#3877ff;
+    border:none;
+    color:white;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.contact-form button:hover{
+    background:#265fd6;
+}
+.social-links{
+    margin-top:20px;
+    text-align:center;
+}
+
+.social-links h3{
+    color:#3877ff;
+    margin-bottom:10px;
+}
+
+.social-links a{
+    display:inline-block;
+    margin:10px;
+    padding:10px 20px;
+    text-decoration:none;
+    color:white;
+    border:2px solid #3877ff;
+    border-radius:8px;
+    transition:0.3s;
+}
+
+.social-links a:hover{
+    background:#3877ff;
+    transform:scale(1.05);
+}
+
+/* ========================= */
+/* FOOTER */
+/* ========================= */
+footer{
+    text-align:center;
+    padding:20px;
+    background:#111;
+    margin-top:40px;
+}
+
+/* ========================= */
+/* RESPONSIVE DESIGN */
+/* ========================= */
+@media(max-width:768px){
+
+    .container{
+        flex-direction:column;
+    }
+
+    .left-container{
+        width:100%;
+        padding:100px 20px;
+        text-align:center;
+    }
+
+    .right-container{
+        display:none;
+    }
+
+    .navlist{
+        flex-wrap:wrap;
+        gap:1rem;
+        height:auto;
+        padding:10px;
+    }
+
+    .about-card,
+    .edu-card,
+    .card,
+    .contact-form{
+        width:90%;
+    }
+
+    .page-section h1{
+        font-size:2rem;
+    }
+}
